@@ -9,7 +9,7 @@ jobs:
     name: Windows (MSVC, Release)
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Configure
         run: cmake --preset windows
       - name: Build

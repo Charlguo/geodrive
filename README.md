@@ -23,7 +23,7 @@ elevations, built on the fly from free public elevation and satellite data, in C
 
 ## Build and run
 
-geodrive runs on Windows. You need Visual Studio 2022 with the C++ workload, which includes CMake.
+geodrive runs on Windows. You need Visual Studio 2022 or newer with the C++ workload, which includes CMake.
 Dependencies (GLFW, GLM, Dear ImGui, GoogleTest) are downloaded by CMake. The OpenGL loader (glad) and
 stb_image are vendored in `third_party/`.
 
